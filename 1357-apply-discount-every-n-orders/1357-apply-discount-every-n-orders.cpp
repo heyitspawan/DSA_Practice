@@ -23,7 +23,7 @@ public:
         }
         if (count % c == 0) {
             ans = ans * (double)((100.0 - dis) / 100);
-            // count=0;
+            count=0;
         }
         return ans;
     }
