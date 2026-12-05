@@ -45,6 +45,7 @@
 | [0242-valid-anagram](https://github.com/heyitspawan/DSA_Practice/tree/master/0242-valid-anagram) |
 | [0301-remove-invalid-parentheses](https://github.com/heyitspawan/DSA_Practice/tree/master/0301-remove-invalid-parentheses) |
 | [0344-reverse-string](https://github.com/heyitspawan/DSA_Practice/tree/master/0344-reverse-string) |
+| [0541-reverse-string-ii](https://github.com/heyitspawan/DSA_Practice/tree/master/0541-reverse-string-ii) |
 | [0647-palindromic-substrings](https://github.com/heyitspawan/DSA_Practice/tree/master/0647-palindromic-substrings) |
 | [0678-valid-parenthesis-string](https://github.com/heyitspawan/DSA_Practice/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/heyitspawan/DSA_Practice/tree/master/0856-score-of-parentheses) |
@@ -288,6 +289,7 @@
 | [0125-valid-palindrome](https://github.com/heyitspawan/DSA_Practice/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/heyitspawan/DSA_Practice/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/heyitspawan/DSA_Practice/tree/master/0344-reverse-string) |
+| [0541-reverse-string-ii](https://github.com/heyitspawan/DSA_Practice/tree/master/0541-reverse-string-ii) |
 | [0647-palindromic-substrings](https://github.com/heyitspawan/DSA_Practice/tree/master/0647-palindromic-substrings) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/heyitspawan/DSA_Practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/heyitspawan/DSA_Practice/tree/master/1679-max-number-of-k-sum-pairs) |
