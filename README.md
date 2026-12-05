@@ -336,6 +336,7 @@
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/heyitspawan/DSA_Practice/tree/master/0007-reverse-integer) |
 | [0048-rotate-image](https://github.com/heyitspawan/DSA_Practice/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/heyitspawan/DSA_Practice/tree/master/0062-unique-paths) |
 | [0069-sqrtx](https://github.com/heyitspawan/DSA_Practice/tree/master/0069-sqrtx) |
