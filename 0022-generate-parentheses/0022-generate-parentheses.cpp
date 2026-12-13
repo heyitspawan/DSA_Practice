@@ -1,38 +1,30 @@
 class Solution {
 public:
-    void sol(string s, vector<string>& res, int i, int j) {
-        if (i == 0 && j == 0) {
-            res.push_back(s);
+    vector<string>res;
+    void sol(int i, int j, string a){
+        if(i==0 && j==0){
+            res.push_back(a);
             return;
         }
-        if (i < 0 || j < 0) {
-            return;
-        }
-        if (!s.size()) {
-            sol(s + '(', res, i - 1, j);
-        } else {
-            int n = s.size();
-            if (s[n - 1] == '(') {
-                if (i > 0) {
-                    sol(s + '(', res, i - 1, j);
-                }
-                if (j > i) {
-                    sol(s + ')', res, i, j - 1);
-                }
-
-            } else {
-                if (i > 0) {
-                    sol(s + '(', res, i - 1, j);
-                }
-                if (j > i) {
-                    sol(s + ')', res, i, j - 1);
-                }
+        if(i==0 && j!=0 ){
+            while(j){
+                a+=')';
+                j--;
             }
+            res.push_back(a);
+            return;
         }
+        if(i==j){
+            a+='(';
+            sol(i-1,j,a);
+        }else if(i<j){
+            sol(i-1,j,a+'(');
+            sol(i,j-1,a+')');
+        }
+        return;
     }
     vector<string> generateParenthesis(int n) {
-        vector<string> res;
-        sol("", res, n, n);
+        sol(n,n,"");
         return res;
     }
 };
