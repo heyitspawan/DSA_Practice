@@ -770,4 +770,8 @@
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/heyitspawan/DSA_Practice/tree/master/2301-match-substring-after-replacement) |
+## Linked List
+|  |
+| ------- |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/heyitspawan/DSA_Practice/tree/master/0083-remove-duplicates-from-sorted-list) |
 <!---LeetCode Topics End-->
