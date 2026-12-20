@@ -185,6 +185,7 @@
 | [1929-concatenation-of-array](https://github.com/heyitspawan/DSA_Practice/tree/master/1929-concatenation-of-array) |
 | [1993-operations-on-tree](https://github.com/heyitspawan/DSA_Practice/tree/master/1993-operations-on-tree) |
 | [2097-valid-arrangement-of-pairs](https://github.com/heyitspawan/DSA_Practice/tree/master/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/heyitspawan/DSA_Practice/tree/master/2104-sum-of-subarray-ranges) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/heyitspawan/DSA_Practice/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2241-design-an-atm-machine](https://github.com/heyitspawan/DSA_Practice/tree/master/2241-design-an-atm-machine) |
 | [2256-minimum-average-difference](https://github.com/heyitspawan/DSA_Practice/tree/master/2256-minimum-average-difference) |
@@ -573,11 +574,13 @@
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/heyitspawan/DSA_Practice/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/heyitspawan/DSA_Practice/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/heyitspawan/DSA_Practice/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/heyitspawan/DSA_Practice/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/heyitspawan/DSA_Practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/heyitspawan/DSA_Practice/tree/master/0042-trapping-rain-water) |
+| [2104-sum-of-subarray-ranges](https://github.com/heyitspawan/DSA_Practice/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/heyitspawan/DSA_Practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Prefix Sum
 |  |
