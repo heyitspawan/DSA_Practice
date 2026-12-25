@@ -240,6 +240,7 @@
 | ------- |
 | [0200-number-of-islands](https://github.com/heyitspawan/DSA_Practice/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/heyitspawan/DSA_Practice/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/heyitspawan/DSA_Practice/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/heyitspawan/DSA_Practice/tree/master/0733-flood-fill) |
 | [1020-number-of-enclaves](https://github.com/heyitspawan/DSA_Practice/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/heyitspawan/DSA_Practice/tree/master/1254-number-of-closed-islands) |
@@ -259,6 +260,7 @@
 | [0322-coin-change](https://github.com/heyitspawan/DSA_Practice/tree/master/0322-coin-change) |
 | [0542-01-matrix](https://github.com/heyitspawan/DSA_Practice/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/heyitspawan/DSA_Practice/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/heyitspawan/DSA_Practice/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/heyitspawan/DSA_Practice/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/heyitspawan/DSA_Practice/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/heyitspawan/DSA_Practice/tree/master/1020-number-of-enclaves) |
@@ -377,6 +379,7 @@
 | [0069-sqrtx](https://github.com/heyitspawan/DSA_Practice/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/heyitspawan/DSA_Practice/tree/master/0070-climbing-stairs) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/heyitspawan/DSA_Practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0672-bulb-switcher-ii](https://github.com/heyitspawan/DSA_Practice/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/heyitspawan/DSA_Practice/tree/master/0836-rectangle-overlap) |
 | [1352-product-of-the-last-k-numbers](https://github.com/heyitspawan/DSA_Practice/tree/master/1352-product-of-the-last-k-numbers) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/heyitspawan/DSA_Practice/tree/master/1401-circle-and-rectangle-overlapping) |
@@ -506,6 +509,7 @@
 | ------- |
 | [0078-subsets](https://github.com/heyitspawan/DSA_Practice/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/heyitspawan/DSA_Practice/tree/master/0136-single-number) |
+| [0672-bulb-switcher-ii](https://github.com/heyitspawan/DSA_Practice/tree/master/0672-bulb-switcher-ii) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/heyitspawan/DSA_Practice/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/heyitspawan/DSA_Practice/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/heyitspawan/DSA_Practice/tree/master/3644-maximum-k-to-sort-a-permutation) |
